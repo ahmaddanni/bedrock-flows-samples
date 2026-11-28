@@ -749,18 +749,3 @@ This project is licensed under the MIT-0 License. See the [LICENSE](LICENSE) fil
 > [!IMPORTANT]
 > Examples in this repository are for demonstration purposes.
 > Ensure proper security and testing when deploying to production environments.
-
-## Contributors 💪
-
-<a href="https://github.com/aws-samples/amazon-bedrock-flows-samples/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=aws-samples/amazon-bedrock-flows-samples" />
-</a>
-
-## Stargazers ⭐
-
-[![Stargazers repo roster for @aws-samples/amazon-bedrock-flows-samples](https://reporoster.com/forks/aws-samples/amazon-bedrock-flows-samples)](https://github.com/aws-samples/amazon-bedrock-flows-samples/network/stargazers)
-
-## Forkers 🙌
-
-[![Forkers repo roster for @aws-samples/amazon-bedrock-flows-samples](https://reporoster.com/forks/aws-samples/amazon-bedrock-flows-samples)](https://github.com/aws-samples/amazon-bedrock-flows-samples/network/members)
-
